@@ -14,17 +14,17 @@ Day 3:  Haskell
 
 Day 4:  Lua
 
-Day 5:  Zig
+Day 5:  Go
 
-Day 6:  Go
+Day 6:  Zig
 
-Day 7:  C++
+Day 7:  Javascript
 
-Day 8:  Javascript
+Day 8:  C
 
-Day 9:  Java
+Day 9:  C++
 
-Day 10: C
+Day 10: Java
 
 Day 11: Python
 
